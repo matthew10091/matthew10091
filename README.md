@@ -21,4 +21,3 @@ I am currently developing a digital scoring and results-management system for th
 
 ### 📫 Let's Connect
 - **GitHub:** [@matthew10091](https://github.com/matthew10091)
-- **LinkedIn:** *(Add your LinkedIn URL here when ready)*
