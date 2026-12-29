@@ -21,3 +21,4 @@ I am currently developing a digital scoring and results-management system for th
 
 ### 📫 Let's Connect
 - **GitHub:** [@matthew10091](https://github.com/matthew10091)
+- **Portfolio & CV:** [Aaron Matthew Waliaula — Data Analyst Portfolio](https://matthew10091.github.io)
